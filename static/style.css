@@ -1,0 +1,4 @@
+body { font-family: sans-serif; background: #fafafa; }
+main { max-width: 640px; margin: 2rem auto; padding: 0 1rem; }
+.banner { background: #fff4d6; padding: .6rem 1rem; border: 1px solid #e0c36a; }
+.error { color: #b00020; }

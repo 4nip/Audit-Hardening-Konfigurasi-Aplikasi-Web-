@@ -1,0 +1,20 @@
+# Virtual Environment Python
+venv/
+.venv/
+env/
+
+# File rahasia & environment
+.env
+.env.*
+*.pem
+*.key
+
+# Folder cadangan / arsip
+backup/
+arsip*/
+
+# Cache Python & IDE
+__pycache__/
+*.py[cod]
+.vscode/
+.idea/

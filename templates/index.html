@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h1>Portal Kemahasiswaan</h1>
+<p class="banner">Aplikasi LAB untuk praktikum Keamanan Web. Sengaja dibuat dengan konfigurasi tidak aman.</p>
+<ul>
+  <li><a href="/login">Login</a></li>
+  <li><a href="/report?n=3">Laporan Nilai</a></li>
+  <li><a href="/admin">Panel Admin</a></li>
+</ul>
+<p>Jumlah kunjungan Anda pada sesi ini: <strong>{{ kunjungan }}</strong></p>
+<p>Status halaman: <strong id="status">memuat...</strong></p>
+
+<script src="/static/app.js"></script>
+{% endblock %}

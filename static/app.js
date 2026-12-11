@@ -1,0 +1,1 @@
+document.getElementById('status').textContent = 'halaman berhasil dimuat (skrip eksternal)';
